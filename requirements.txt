@@ -1,0 +1,2 @@
+# Version used to execute the notebook with Python 3.11.6
+pandas==2.3.3
