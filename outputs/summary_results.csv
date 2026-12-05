@@ -1,0 +1,35 @@
+model_year_group,count,median,mean,median_vs_overall_percent,analysis,fuel,transmission
+2015-2020,3200,600000.0,736855.0,50.0,Price by model year group,,
+2010-2014,2681,325000.0,389336.0,-19.0,Price by model year group,,
+1983-2009,1045,140000.0,173080.0,-65.0,Price by model year group,,
+,3755,520000.0,639728.0,30.0,Price by fuel,Diesel,
+,56,320000.0,300500.0,-20.0,Price by fuel,CNG,
+,3077,310000.0,375689.0,-22.0,Price by fuel,Petrol,
+,38,195500.0,200421.0,-51.0,Price by fuel,LPG,
+,584,850000.0,1309712.0,112.0,Price by transmission,,Automatic
+,6342,385000.0,444299.0,-4.0,Price by transmission,,Manual
+2015-2020,405,900000.0,1504259.0,125.0,Transmission within year group,,Automatic
+2010-2014,130,825000.0,1041492.0,106.0,Transmission within year group,,Automatic
+2015-2020,2795,585000.0,625657.0,46.0,Transmission within year group,,Manual
+1983-2009,49,325000.0,413327.0,-19.0,Transmission within year group,,Automatic
+2010-2014,2551,320000.0,356102.0,-20.0,Transmission within year group,,Manual
+1983-2009,996,135000.0,161261.0,-66.0,Transmission within year group,,Manual
+2015-2020,1669,725000.0,916705.0,81.0,Fuel within year group,Diesel,
+2015-2020,1498,480000.0,544547.0,20.0,Fuel within year group,Petrol,
+2010-2014,1718,390000.0,455661.0,-2.0,Fuel within year group,Diesel,
+2015-2020,31,380000.0,372613.0,-5.0,Fuel within year group,CNG,
+2010-2014,918,242000.0,272889.0,-40.0,Fuel within year group,Petrol,
+1983-2009,368,200000.0,242861.0,-50.0,Fuel within year group,Diesel,
+1983-2009,661,120000.0,135782.0,-70.0,Fuel within year group,Petrol,
+2015-2020,196,1747500.0,2082199.0,337.0,Fuel and transmission within year group,Diesel,Automatic
+2010-2014,87,1200000.0,1303391.0,200.0,Fuel and transmission within year group,Diesel,Automatic
+2015-2020,1473,700000.0,761622.0,75.0,Fuel and transmission within year group,Diesel,Manual
+2015-2020,209,650000.0,962268.0,62.0,Fuel and transmission within year group,Petrol,Automatic
+2010-2014,43,450000.0,511605.0,12.0,Fuel and transmission within year group,Petrol,Automatic
+2015-2020,1289,450000.0,476817.0,12.0,Fuel and transmission within year group,Petrol,Manual
+2015-2020,31,380000.0,372613.0,-5.0,Fuel and transmission within year group,CNG,Manual
+2010-2014,1631,375000.0,410441.0,-6.0,Fuel and transmission within year group,Diesel,Manual
+1983-2009,34,235000.0,255971.0,-41.0,Fuel and transmission within year group,Petrol,Automatic
+2010-2014,875,235000.0,261158.0,-41.0,Fuel and transmission within year group,Petrol,Manual
+1983-2009,353,200000.0,220462.0,-50.0,Fuel and transmission within year group,Diesel,Manual
+1983-2009,627,120000.0,129265.0,-70.0,Fuel and transmission within year group,Petrol,Manual
